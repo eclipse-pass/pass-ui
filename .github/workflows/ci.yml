@@ -19,8 +19,6 @@ jobs:
           node-version: 24
       - name: Install pnpm
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
-        with:
-          version: 9
       - name: Install Dependencies
         run: pnpm install
       - name: Lint
@@ -39,8 +37,6 @@ jobs:
           node-version: 24
       - name: Install pnpm
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
-        with:
-          version: 9
       - name: Install Dependencies
         run: pnpm install
       - name: Typecheck
@@ -64,8 +60,6 @@ jobs:
           node-version: ${{ matrix.node-version }}
       - name: Install pnpm
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
-        with:
-          version: 9
       - name: Install Dependencies
         run: pnpm install
       - name: Run Tests
