@@ -63,7 +63,7 @@
     "ember-simple-auth": "^8.3.0",
     "survey-core": "^2.0.0",
     "survey-js-ui": "^2.0.0",
-    "sweetalert2": "11.17.2"
+    "sweetalert2": "11.22.4"
   },
   "devDependencies": {
     "@babel/core": "^7.24.7",
