@@ -163,7 +163,14 @@
     "overrides": {
       "brace-expansion@^1": "^1.1.12",
       "brace-expansion@^2": "^2.0.2",
-      "handlebars": ">=4.7.9"
+      "handlebars": ">=4.7.9",
+      "@warp-drive/core": "5.8.1",
+      "@glint/ember-tsc": "1.1.1",
+      "@glint/template": "1.7.4",
+      "ember-concurrency": "5.1.0",
+      "survey-core": "2.0.4",
+      "survey-js-ui": "2.0.4",
+      "stylelint": "16.6.1"
     }
   },
   "exports": {
