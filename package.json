@@ -1,6 +1,6 @@
 {
   "name": "pass-ui",
-  "version": "2.6.0",
+  "version": "2.7.0-SNAPSHOT",
   "private": true,
   "packageManager": "pnpm@9.15.9",
   "description": "The user interface for the eclipse-pass project",
